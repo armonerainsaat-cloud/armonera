@@ -146,3 +146,5 @@ form small{font-size:.95rem}
 .hizmet h3 a{display:inline;padding:0;color:inherit;font-weight:400;text-decoration:none}.hizmet h3 a:hover{text-decoration:underline;text-decoration-color:var(--altin)}
 @media (min-width:1100px){.dortlu{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:26px}}
 @media (min-width:700px) and (max-width:1099px){.dortlu{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.kucuk{font-size:1.6rem}.hizmet h2 a,.hizmet .liste a{padding:4px 0;color:var(--lacivert);font-weight:inherit;display:inline-block}.hizmet .liste a{font-weight:500}
+.mahalle{list-style:none;margin:0;padding:0;columns:4 200px;column-gap:28px}.mahalle li{padding:4px 0;break-inside:avoid}
